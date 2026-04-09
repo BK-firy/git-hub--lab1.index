@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>美丽校园—春华</title>
+    <style>
+        /* 基础样式 */
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* 标题样式 */
+        h1 {
+            color: #2c5e3e;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #5a7d5a;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: normal;
+            margin-top: 5px;
+            margin-bottom: 30px;
+        }
+        
+        hr {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #2c5e3e, transparent);
+            margin: 30px 0;
+        }
+        
+        /* 导航链接 */
+        p:first-of-type {
+            text-align: center;
+            background-color: #f0f7f0;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        a {
+            color: #3a7c5c;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover {
+            background-color: #3a7c5c;
+            color: white;
+        }
+        
+        /* 内容区域 */
+        h3 {
+            color: #2c5e3e;
+            font-size: 1.8rem;
+            padding-left: 15px;
+            border-left: 5px solid #3a7c5c;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        
+        p {
+            text-align: justify;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            line-height: 1.8;
+        }
+        
+        /* 列表样式 */
+        ul {
+            background-color: white;
+            padding: 20px 20px 20px 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+            padding-left: 10px;
+        }
+        
+        li:before {
+            content: "•";
+            color: #3a7c5c;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        /* 图片区域 */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .img-container {
+            width: 280px;
+            height: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .img-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+        
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .img-container:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* 返回顶部链接 */
+        p:last-of-type {
+            text-align: center;
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #f0f7f0;
+            border-radius: 8px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .img-container {
+                width: 90%;
+                max-width: 400px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* 装饰元素 */
+        body:before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, #3a7c5c, #5a9c7c, #3a7c5c);
+            z-index: 1000;
+        }
+        
+        /* 段落首行缩进 */
+        p:not(:first-of-type):not(:last-of-type) {
+            text-indent: 2em;
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面主标题 -->
+    <h1>美丽校园—春华</h1>
+    
+    <!-- 作者信息 -->
+    <h2>作者：古东晨 | 班级：计本2502 | 学号：20252200044</h2>
+    
+    <!-- 水平分割线 -->
+    <hr>
+    
+    <!-- 锚点链接，用于跳转到页面内不同部分 -->
+    <p>快速导航：
+        <a href="#natural">自然风光</a> |
+        <a href="#cultural">人文景观</a> |
+        <a href="#gallery">校园相册</a>
+    </p>
+    
+    <!-- 自然风光部分 -->
+    <h3 id="natural">自然风光</h3>
+    <p>
+        春天悄然降临校园，万物复苏。晨光熹微时，漫步于林荫小径，两侧的樱花树已绽放出淡粉色的花朵，微风拂过，花瓣如雪花般飘落，洒在青石板路上，织就一幅流动的画卷。路旁的草坪刚刚冒出嫩绿的新芽，露珠在叶片上闪烁，仿佛撒了一地碎钻。不远处的人工湖畔，垂柳抽出鹅黄色的枝条，轻轻摇曳，倒映在清澈的湖水中，与蓝天白云相映成趣。偶尔有鸟儿掠过水面，泛起圈圈涟漪，打破这片宁静，却又增添几分生机。<br><br>
+        穿过湖上的石桥，是一片开阔的花圃。郁金香、风信子、三色堇竞相开放，红、黄、紫、白交织成绚烂的锦缎，芬芳扑鼻。花丛中蜜蜂忙碌，蝴蝶翩跹，勾勒出春日的忙碌与喜悦。沿着花圃向西，是一片小树林，樟树、梧桐、银杏已披上新绿，阳光透过层层叠叠的树叶，投下斑驳的光影。林间设有石凳木椅，常有学子在此晨读或沉思，沙沙的翻书声与鸟鸣虫唱合成一曲自然的交响。春日的校园，处处洋溢着生命的活力与色彩，让人心旷神怡，流连忘返。<br><br>
+        午后，阳光温暖而不炙热，是最宜人的时光。操场上，学生们奔跑、嬉戏，欢笑声回荡在空气中；图书馆前的草坪上，有人躺卧着仰望天空，有人围坐讨论。夕阳西下时，天边泛起橙红色的晚霞，将整个校园染上一层金辉，教学楼、图书馆的玻璃幕墙反射着柔和的光，宛如童话中的城堡。夜幕降临，路灯渐次亮起，勾勒出校园的轮廓，静谧而安详。春日的校园，不仅有着视觉上的美丽，更充满着青春的朝气与希望，是梦想启航的地方。
+    </p>
+    
+    <!-- 人文景观部分 -->
+    <h3 id="cultural">人文景观</h3>
+    <ul>
+        <li>百年钟楼：校园的标志性建筑，钟声悠扬，见证历史变迁。</li>
+        <li>图书馆"智慧之眼"：现代设计风格，藏书丰富，是学术交流的中心。</li>
+        <li>校友纪念园：绿树成荫，碑石林立，铭刻着历代学子的荣光与梦想。</li>
+    </ul>
+    
+    <!-- 图片展示区域 -->
+    <h3 id="gallery">校园相册</h3>
+    <div class="gallery">
+        <!-- 每个图片用div包裹，宽度和高度均为220px -->
+        <div class="img-container">
+            <img src="campus1.jpg" alt="校园春景-樱花道">
+        </div>
+        <div class="img-container">
+            <img src="campus2.jpg" alt="校园春景-湖畔垂柳">
+        </div>
+        <div class="img-container">
+            <img src="campus3.jpg" alt="校园春景-图书馆">
+        </div>
+    </div>
+    
+    <!-- 返回顶部的锚点链接 -->
+    <p><a href="#">返回顶部</a></p>
+</body>
+</html>
